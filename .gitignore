@@ -217,3 +217,13 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 processed_energy_feature_data.csv
+
+# Project data and generated artifacts
+data/*.csv
+data/*.parquet
+data/*.paruqet
+output/processed/
+processed_data.csv
+signal_metadata.csv
+.vscode/
+output/charts/2_3_4_bat_thuong_chat_luong.png

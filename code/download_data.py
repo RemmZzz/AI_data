@@ -1,6 +1,6 @@
-import kagglehub
+from common_energy import RAW_FILE
 
-# Download latest version
-path = kagglehub.dataset_download("robikscube/hourly-energy-consumption")
 
-print("Path to dataset files:", path)
+print("Du an su dung database that co san tai:")
+print(RAW_FILE)
+print("Schema bat buoc: Time, Name, Original_value_float")
